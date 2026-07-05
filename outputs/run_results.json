@@ -1,0 +1,102 @@
+[
+  {
+    "invoice_id":"X00016469612",
+    "source_file":"data\/images\\X00016469612.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"BOOK TALK (TAMAN DAYA) SDN BHD",
+    "date":"2018-12-25",
+    "total_amount":9.0,
+    "address":"NO.55, 57 & 59, JALAN SAGU 18, TAMAN DAYA, 81100 JOHOR BAHRU, JOHOR."
+  },
+  {
+    "invoice_id":"X00016469619",
+    "source_file":"data\/images\\X00016469619.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"INDAH GIFT & HOME DECO",
+    "date":"2018-10-19",
+    "total_amount":60.3,
+    "address":"27, JALAN DEDAP 13, TAMAN JOHOR JAYA, 81100 JOHOR BAHRU, JOHOR."
+  },
+  {
+    "invoice_id":"X00016469620",
+    "source_file":"data\/images\\X00016469620.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"MR D.I.Y. (JOHOR) SDN BHD",
+    "date":"2019-01-12",
+    "total_amount":33.9,
+    "address":"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR"
+  },
+  {
+    "invoice_id":"X00016469622",
+    "source_file":"data\/images\\X00016469622.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"YONGFATT ENTERPRISE",
+    "date":"2018-12-25",
+    "total_amount":80.9,
+    "address":"NO.122,124, JALAN DEDAP 13\n81100 JOHOR BAHRU"
+  },
+  {
+    "invoice_id":"X00016469623",
+    "source_file":"data\/images\\X00016469623.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"MR D.I.Y. (M) SDN BHD",
+    "date":"2018-11-18",
+    "total_amount":30.9,
+    "address":"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR"
+  },
+  {
+    "invoice_id":"X00016469669",
+    "source_file":"data\/images\\X00016469669.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"ABC HO TRADING",
+    "date":"2019-01-09",
+    "total_amount":31.0,
+    "address":"No.2&4, JALAN HARMONI 3\/2, TAMAN DESA HARMONI. 81100 JOHOR BAHRU, JOHOR"
+  },
+  {
+    "invoice_id":"X00016469672",
+    "source_file":"data\/images\\X00016469672.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"SOON HUAT MACHINERY ENTERPRISE",
+    "date":"2019-01-11",
+    "total_amount":327.0,
+    "address":"NO.53 JALAN PUTRA 1, TAMAN SRI PUTRA, 81200 JOHOR BAHRU JOHOR"
+  },
+  {
+    "invoice_id":"X00016469676",
+    "source_file":"data\/images\\X00016469676.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"S.H.H. MOTOR ( SUNGAI RENGIT ) SDN. BHD.",
+    "date":"2019-01-23",
+    "total_amount":20.0,
+    "address":"No. 343, Jalan Kurau, Sungai Rengit, 81620 Pengerang, Johor."
+  },
+  {
+    "invoice_id":"X51005200938",
+    "source_file":"data\/images\\X51005200938.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"PERNIAGAAN ZHENG HUI",
+    "date":"2018-02-12",
+    "total_amount":112.46,
+    "address":"NO.59 JALAN PERMAS 9\/5 BANDAR BARU PERMAS JAYA, 81750 JOHOR BAHRU"
+  },
+  {
+    "invoice_id":"X51005230617",
+    "source_file":"data\/images\\X51005230617.jpg",
+    "status":"processed",
+    "failure_reason":null,
+    "company_name":"Gerbang Alaf Restaurants Sdn Bhd",
+    "date":"2018-01-18",
+    "total_amount":26.6,
+    "address":"Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21\/39,47400 Petaling Jaya Selangor"
+  }
+]

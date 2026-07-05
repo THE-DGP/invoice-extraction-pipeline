@@ -1,0 +1,15 @@
+invoice_id,company_name,date,total_amount,address,source_file,failure_reason,processed_at,reviewed
+X51005268200,,,,,data/images\X51005268200.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-04T18:51:15.643005,0
+X51005268262,,,,,data/images\X51005268262.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-04T18:53:54.988016,0
+X51005268400,,,,,data/images\X51005268400.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-04T18:56:35.855409,0
+X00016469623,,,,,data/images\X00016469623.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:07:43.436820,0
+X00016469669,,,,,data/images\X00016469669.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:07:44.258592,0
+X00016469672,,,,,data/images\X00016469672.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:07:45.120623,0
+X00016469676,,,,,data/images\X00016469676.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:07:45.853073,0
+X51005200938,,,,,data/images\X51005200938.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:07:46.541952,0
+X51005230617,,,,,data/images\X51005230617.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:07:47.275541,0
+X51005255805,,,,,data/images/X51005255805.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T18:52:19.074634,0
+X00016469612,,,,,data\images\X00016469612.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T19:51:51.417536,0
+X00016469619,,,,,data\images\X00016469619.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T19:52:08.312160,0
+X00016469620,,,,,data\images\X00016469620.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T19:52:25.312318,0
+X00016469622,,,,,data\images\X00016469622.jpg,4 fields could not be extracted; company_name is missing; date is missing; total_amount is missing,2026-07-05T19:52:42.919978,0
